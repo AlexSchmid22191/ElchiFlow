@@ -74,6 +74,8 @@ class ElchMainWindow(QWidget):
         self.controlmenu.menus['Plotting'].buttons['Start'].clicked.connect(self.matplotframe.start_plotting)
         self.controlmenu.menus['Plotting'].buttons['Clear'].clicked.connect(self.matplotframe.clear_plot)
         self.controlmenu.menus['Plotting'].buttons['Scale'].clicked.connect(self.matplotframe.switch_scale)
+        self.controlmenu.menus['Plotting'].buttons['Autoscale'].clicked.connect(self.matplotframe.toggle_autoscale)
+        self.controlmenu.menus['Plotting'].buttons['Zoom'].clicked.connect(self.matplotframe.toolbar.zoom)
 
         self.controlmenu.menus['Plotting'].check_group.buttonToggled.connect(self.matplotframe.set_plot_visibility)
 
